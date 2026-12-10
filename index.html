@@ -476,7 +476,7 @@
   }
 
   function parseRoute(pathname) {
-    var path = pathname.replace(/\/+$|^\/+$/g, '');
+    var path = pathname.replace(/^\/+|\/+$/g, '');
     switch (path) {
       case '':
       case 'home':
